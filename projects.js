@@ -8,9 +8,9 @@
    Optional: image: "my-project.png" replaces the placeholder (store it beside this file).
    ============================================================ */
 const PROJECTS = [
-  { title: "Football Hub", category: "Web", soon: true,
+  { title: "Football Hub", category: "Web", soon: false,
     description: "A football update website.",
-    tags: [" Web: Next.js (App Router), TypeScript, Tailwind CSS", "API: Node.js, Express, TypeScript, Socket.IO", "Data: PostgreSQL with Prisma, Redis for caching"], live: "Yea", github: "", hue: 255 },
+    tags: [" Web: Next.js (App Router), TypeScript, Tailwind CSS", "API: Node.js, Express, TypeScript, Socket.IO", "Data: PostgreSQL with Prisma, Redis for caching"], live: "https://football-hub-rust.vercel.app", github: "", hue: 255 },
   { title: "Project Two", category: "Mobile", soon: true,
     description: "A mobile app. Details coming soon.",
     tags: ["Mobile"], live: "", github: "", hue: 200 },
